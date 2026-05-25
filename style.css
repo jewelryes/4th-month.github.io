@@ -1,0 +1,26 @@
+@import url('https://fonts.googleapis.com/css2?family=Archivo:ital,wght@0,100..900;1,100..900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&family=Nunito:ital,wght@0,200..1000;1,200..1000&family=Playwrite+NO:wght@100..400&family=Raleway:ital,wght@0,100..900;1,100..900&family=Roboto+Slab:wght@100..900&family=Saira+Stencil:ital,wght@0,100..900;1,100..900&family=Sekuya&display=swap');
+
+body{
+  font-family:'Roboto Slab';
+  background-color:pink;
+  padding:5px;
+}
+.container{
+  font-family:'Roboto Slab';
+  background-color:rgba(120, 12,320, 0.2);
+  width:320px;
+  border:2px solid white;
+}
+.button{
+  background-color:120, 12, 329, 0.2;
+  font-size:22px;
+  border-radius:3px;
+}
+.button:hover{
+  background-color:rgba(120, 12, 420, 0.2);
+  box-shadow:2px 2px 22px black;
+  color:white;
+}
+input{
+  font-size:18px;
+}
